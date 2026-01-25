@@ -1,12 +1,15 @@
+function Profile({person, size}){
+return(
+  <p>{person.name}</p>
+)
+}
 export default function App() {
   return (
-    <>
-    <div className="intro">
-      <h1>Welcome to my Website!</h1>
+    <div>
+      <Profile size={100} person={{ name: 'Katsuko Saruhashi', imageId: 'YfeOqp2' }} />
+      <Profile size={80} person={{ name: 'Aklilu Lemma', imageId: 'OKS67lh' }} />
+      <Profile size={50} person={{ name: 'Lin Lanying', imageId: '1bX5QH6' }} />
     </div>
-    <p className="para">you can find my thoughts here....
-    <br/><br/>
-    <b>And <i> pictures</i></b> of scientists</p>
-    </>
-  )
+  );
 }
+
