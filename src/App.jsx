@@ -1,14 +1,51 @@
-function Profile({person, size}){
-return(
-  <p>{person.name}</p>
-)
-}
+import {getImageUrl} from './utils.jsx'
+
 export default function App() {
   return (
     <div>
-      <Profile size={100} person={{ name: 'Katsuko Saruhashi', imageId: 'YfeOqp2' }} />
-      <Profile size={80} person={{ name: 'Aklilu Lemma', imageId: 'OKS67lh' }} />
-      <Profile size={50} person={{ name: 'Lin Lanying', imageId: '1bX5QH6' }} />
+      <h1>Notable Scientists</h1>
+      <section className='profile'>
+        <img 
+        src={getImageUrl('szV5sdG')} 
+        alt="Maria" 
+        width={70}
+        height={60}/>
+        <ul>
+          <li>
+            <b>Profession: </b> 
+            physicist and chemist
+          </li>
+          <li>
+            <b>Awards: 4 </b> 
+            (Nobel Prize in Physics, Nobel Prize in Chemistry, Davy Medal, Matteucci Medal)
+          </li>
+          <li>
+            <b>Discovered: </b>
+            polonium (chemical element)
+          </li>
+        </ul>
+      </section>
+      <section className='profile'>
+        <img 
+        src={getImageUrl('YfeOqp2')} 
+        alt="Maria" 
+        width={70}
+        height={60}/>
+        <ul>
+          <li>
+            <b>Profession: </b> 
+            physicist and chemist
+          </li>
+          <li>
+            <b>Awards: 4 </b> 
+            (Nobel Prize in Physics, Nobel Prize in Chemistry, Davy Medal, Matteucci Medal)
+          </li>
+          <li>
+            <b>Discovered: </b>
+            polonium (chemical element)
+          </li>
+        </ul>
+      </section>
     </div>
   );
 }
