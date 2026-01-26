@@ -1,2 +1,6 @@
-learning react from the scrash
-created first component
+
+# learning react from the scratch
+
+# created first component
+
+# Exporing the props

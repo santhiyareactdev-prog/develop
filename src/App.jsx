@@ -1,52 +1,49 @@
-import {getImageUrl} from './utils.jsx'
 
-export default function App() {
+function Item({name, isPacked}){
+
   return (
-    <div>
-      <h1>Notable Scientists</h1>
-      <section className='profile'>
-        <img 
-        src={getImageUrl('szV5sdG')} 
-        alt="Maria" 
-        width={70}
-        height={60}/>
-        <ul>
-          <li>
-            <b>Profession: </b> 
-            physicist and chemist
-          </li>
-          <li>
-            <b>Awards: 4 </b> 
-            (Nobel Prize in Physics, Nobel Prize in Chemistry, Davy Medal, Matteucci Medal)
-          </li>
-          <li>
-            <b>Discovered: </b>
-            polonium (chemical element)
-          </li>
-        </ul>
-      </section>
-      <section className='profile'>
-        <img 
-        src={getImageUrl('YfeOqp2')} 
-        alt="Maria" 
-        width={70}
-        height={60}/>
-        <ul>
-          <li>
-            <b>Profession: </b> 
-            physicist and chemist
-          </li>
-          <li>
-            <b>Awards: 4 </b> 
-            (Nobel Prize in Physics, Nobel Prize in Chemistry, Davy Medal, Matteucci Medal)
-          </li>
-          <li>
-            <b>Discovered: </b>
-            polonium (chemical element)
-          </li>
-        </ul>
-      </section>
-    </div>
-  );
-}
+    <li>{name}{isPacked ?'✅' : '❌'}</li>
+  )
 
+}
+export default function App(){
+  return(
+    <section>
+      <h1> Exporing the conditional Rendering</h1>
+      <ul>
+         <Item 
+          isPacked={true} 
+          name="Aggresiveness with Virat Koli" 
+        />
+         <Item 
+          isPacked={true} 
+          name="Election With Vijay" 
+        />
+         <Item 
+          isPacked={false} 
+          name="Cricket with Dhoni" 
+        />
+         <Item 
+          isPacked={true} 
+          name="Pani with josy George" 
+        />
+         <Item 
+          isPacked={false} 
+          name="Space with sunitha" 
+        />
+         <Item 
+          isPacked={true} 
+          name="Car with gear" 
+        />
+         <Item 
+          isPacked={false} 
+          name="Helmet with a golden leaf " 
+        />
+         <Item 
+          isPacked={true} 
+          name="Space with root" 
+        />
+      </ul>
+    </section>
+  )
+}
